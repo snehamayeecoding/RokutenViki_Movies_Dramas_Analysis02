@@ -96,4 +96,4 @@ To allow the clustering model to compare text, categories, and numbers fairly on
 
 ## 🤝 Connect with Me
 * **GitHub:** [snehamayeecoding](https://github.com/snehamayeecoding)
-* **LinkedIn:** [Snehamayee Behera](www.linkedin.com/in/snehamayee-behera-data)
+* **LinkedIn:** [Snehamayee Behera](https://www.linkedin.com/in/snehamayee-behera-data)
